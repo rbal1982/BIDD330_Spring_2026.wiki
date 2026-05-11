@@ -1,6 +1,6 @@
 In this second assignment a connection was made to the Black_Unemployment database using the UW VPN connection.
 
-A data model was constructed by joining tables DimCountry, DimState, DimDate, FactCovid, and FactUnemployment.
+A data model was constructed by joining tables DimCountry, DimState, DimDate, FactCovid, and FactUnemployment in Tableau.
 
 After visuals were created that displayed the row counts for tables.
 
