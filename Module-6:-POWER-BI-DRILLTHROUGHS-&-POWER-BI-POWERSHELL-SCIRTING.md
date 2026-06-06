@@ -23,18 +23,18 @@ It will come in handy in investigating issues related to reports.
 
 The module is composed of several submodules, including:
 
-MicrosoftPowerBIMgmt.Profile (authentication)
-MicrosoftPowerBIMgmt.Workspaces
-MicrosoftPowerBIMgmt.Reports
-MicrosoftPowerBIMgmt.Data
-MicrosoftPowerBIMgmt.Capacities
-MicrosoftPowerBIMgmt.Admin
+* MicrosoftPowerBIMgmt.Profile (authentication)
+* MicrosoftPowerBIMgmt.Workspaces
+* MicrosoftPowerBIMgmt.Reports
+* MicrosoftPowerBIMgmt.Data
+* MicrosoftPowerBIMgmt.Capacities
+* MicrosoftPowerBIMgmt.Admin
 
 Some of the automation tasks that could be used with this cmdlet might be:
--getting a list of reports in a workspace
--setting up authentication for users
--getting a list of users
--publishing a PBIX file
--refreshing a dataset
+* -getting a list of reports in a workspace
+* -setting up authentication for users
+* -getting a list of users
+* -publishing a PBIX file
+* -refreshing a dataset
 
 I plan to spend a bit of time investingating this cmdlet further.
