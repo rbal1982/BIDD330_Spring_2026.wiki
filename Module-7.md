@@ -21,7 +21,7 @@ all in one interactive document.
 ChatGPT and other AI tools were a boon in this course, they were crucial in helping me 
 overcome any roadblocks that I encountered. Unlike search engines, these tools analyzed my queries,
 and provided solutions to any problem that I had. My experience in this course with AI has
-changed my attitude to these tools.
+changed my perspective, I am quite impressed with the capabilities of AI.
 
 Constructing measures, answering business questions, ETL, medallion architectures, and AI are topics
 that I will continue to explore, read about, and build upon in my spare time.
